@@ -1,0 +1,61 @@
+.venv/
+.env
+.DS_Store
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+kaggle.json
+
+data/raw/
+data/processed/
+database/
+dashboard/data/
+dashboard/powerbi/
+reports/excel/
+models/
+
+*.duckdb
+*.duckdb.wal
+*.zip
+*.parquet
+*.pbix
+~$*
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Credentials
+.env
+.env.*
+.streamlit/secrets.toml
+kaggle.json
+
+# Local datasets and databases
+data/
+database/
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Local application backups
+app/app_backup*.py
+
+# Generated data and reports
+dashboard/data/
+dashboard/powerbi/
+reports/
+models/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local logs
+*.log
