@@ -1,0 +1,3 @@
+sales_channel_id,channel_name,purchase_records,purchasing_customers,recorded_purchase_value,average_recorded_price,purchase_share_pct
+2,Channel 2,22379862,1108418,668963.146126341,0.029891298977908844,70.40277430165868
+1,Channel 1,9408462,737118,215682.82791863952,0.022924344905537113,29.597225698341315
