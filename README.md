@@ -4,6 +4,12 @@ End-to-end retail analytics project exploring customer behavior,
 purchase patterns, product performance, retention, and
 personalized recommendation strategies using historical H&M data.
 
+## Live Project
+
+- [Streamlit Dashboard](https://hm-kayzin.streamlit.app)
+- [Power BI Report (PDF)](https://github.com/kayzin-ajou/hm-fashion-retail-customer-intelligence/blob/main/dashboard/powerbi/HM_PowerBI_Report.pdf)
+- [GitHub Repository](https://github.com/kayzin-ajou/hm-fashion-retail-customer-intelligence)
+
 ## Project Overview
 
 | Metric | Value |

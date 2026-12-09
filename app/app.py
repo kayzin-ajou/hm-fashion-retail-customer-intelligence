@@ -178,7 +178,7 @@ with st.sidebar:
     st.divider()
 
     st.markdown(
-        "[Power BI Report](https://app.powerbi.com/groups/me/reports/7dbb067d-9ce3-4104-a94f-8548837c2048)"
+        "[Power BI Report (PDF)](https://github.com/kayzin-ajou/hm-fashion-retail-customer-intelligence/blob/main/dashboard/powerbi/HM_PowerBI_Report.pdf)"
     )
 
     st.markdown(
